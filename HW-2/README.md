@@ -22,7 +22,7 @@ Este repositório contém o relatório técnico, os códigos-fonte em R e os rec
 ```text
 ├── relatorio.pdf        # Relatório final consolidado em PDF
 ├── data/           # Scripts e códigos-fonte em R referentes às questões
-└── figure/         # Gráficos e figuras gerados durante a análise (PMF/CDF, Poisson, Histogramas)
+└── figure/         # Gráficos e figuras gerados durante a análise
 ```
 
 ## 👥 Equipe e Contribuições
