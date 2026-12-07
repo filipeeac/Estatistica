@@ -1,6 +1,6 @@
 # Homework II — Estatística para Engenheiros (TI0111)
 
-**Instituição:** Universidade Federal do Ceará (UFC) — Departamento de Teleinformática  
+**Instituição:** Universidade Federal do Ceará (UFC) — Departamento de Engenharia de Teleinformática  (DETI)
 **Período:** 2026.2
 
 ---
@@ -16,14 +16,6 @@ Este repositório contém o relatório técnico, os códigos-fonte em R e os rec
 * **Questão 4 (Correlação e Regressão Linear Simples):** Estudo da relação entre carga de processamento ($X$) e temperatura ($T$) via correlação de Pearson e ajuste por Mínimos Quadrados Ordinários (OLS)
 
 ---
-
-## 📂 Estrutura do Repositório
-
-```text
-├── relatorio.pdf        # Relatório final consolidado em PDF
-├── data/           # Scripts e códigos-fonte em R referentes às questões
-└── figure/         # Gráficos e figuras gerados durante a análise
-```
 
 ## 👥 Equipe e Contribuições
 
